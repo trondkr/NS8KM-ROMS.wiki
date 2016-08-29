@@ -2,10 +2,21 @@ Welcome to the NS8KM-ROMS wiki!
 
 ## Download the source code
 
-* Download the source files for ROMS-ICE V37 (Kates version including sea-ice).
-* Download the three directories IS4DVAR, MAIN2009, and FORWARD and place on Hexagon. 
-* Change all paths to the current ones appropriate for you in runJobs.pbs and build.sh scripts.
-* Move into IS4DVAR and FORWARD and run compile. Move result files to MAIN2009
+1. Download the source files for ROMS-ICE V37 (Kates version including sea-ice).
+2. Download the three directories IS4DVAR, MAIN2009, and FORWARD and place on Hexagon. 
+3. Move into the folder IS4DVAR/Forward/Run and edit the script build.sh to point to your source code (ROMS-ICE V37). 
+ * Compile the is4dvar model on two CPUS by running:
+    `./build.sh - j 2` 
+
+ * When the compilation has finished, copy the file oceanM to MAIN2009/da_oceanM
+
+ * Move into the folder FORWARD/Forward/Run and edit the script build.sh to point to your source code (ROMS-ICE V37). 
+ * Compile the forward model on two CPUS by running:
+    `./build.sh - j 2` 
+ * When the compilation has finished, copy the file oceanM to MAIN2009/nl_oceanM
+ 
+4. Change all paths to the current ones appropriate for you in runJobs.pbs and build.sh scripts.
+5. Move into IS4DVAR and FORWARD and run compile. Move result files to MAIN2009
 
 ## Create forcing:
 
