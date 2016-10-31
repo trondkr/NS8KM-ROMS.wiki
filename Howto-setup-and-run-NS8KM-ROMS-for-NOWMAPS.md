@@ -1,7 +1,7 @@
 ## Welcome to the NS8KM-ROMS wiki!
 
-FINAL RAW ROMS FILES FROM 2010-2014 simulations are found on Hexagon in folder : /imr/vol5/NS8KM/DELIVERY2010-2014
-FINAL CONVERTED MMY FILES FROM 1993-2014 simulations are found on Hexagon in folder : /imr/vol5/NS8KM/DELIVERY1993-2014-FINALFILES-31102016/
+* FINAL RAW ROMS FILES FROM 2010-2014 simulations are found on Hexagon in folder : /imr/vol5/NS8KM/DELIVERY2010-2014
+* FINAL CONVERTED MMY FILES FROM 1993-2014 simulations are found on Hexagon in folder : /imr/vol5/NS8KM/DELIVERY1993-2014-FINALFILES-31102016/
 
 ## STEPS TO SETUP NS8KM:
 
