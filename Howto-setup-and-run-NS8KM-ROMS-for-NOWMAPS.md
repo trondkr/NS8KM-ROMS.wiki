@@ -2,6 +2,10 @@ Welcome to the NS8KM-ROMS wiki!
 
 ## Download the source code
 
+**## FINAL RAW ROMS FILES FROM 2010-2014 simulations are found on Hexagon in folder : /imr/vol5/NS8KM/DELIVERY2010-2014**
+**## FINAL CONVERTED MMY FILES FROM 1993-2014 simulations are found on Hexagon in folder : /imr/vol5/NS8KM/DELIVERY1993-2014-FINALFILES-31102016/**
+
+
 1. Download the source files for ROMS-ICE V37 (Kates version including sea-ice).
 2. Download the three directories IS4DVAR, MAIN2009, and FORWARD and place on Hexagon. 
 3. Move into the folder IS4DVAR/Forward/Run and edit the script build.sh to point to your source code (ROMS-ICE V37). 
